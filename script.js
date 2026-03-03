@@ -1,3 +1,3 @@
-package main
+box
 import "fmt"
     
